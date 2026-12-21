@@ -1,4 +1,4 @@
-// Ember Coast Courier hand-in program (Node 22, standard library only).
+// Ember Coast Courier — four-aircraft sunset courier flight game, hand-in program (Node 22, standard library only).
 // Copies game/ and screenshots/ beside this file into the output directory
 // (/output in the grader, MAKEFUN_OUTPUT_DIR locally) and writes dossier.json
 // with the vendored make.fun library, byte for byte as the gate rebuilds it.

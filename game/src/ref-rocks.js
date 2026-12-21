@@ -2,7 +2,7 @@
 // rock_07; see game/assets/ASSETS-CC0.txt) placed as stratified cliff panels
 // around the arch, lighthouse headland and shoreline. Loaded async; the
 // procedural coast underneath stays flyable before/without them.
-import { GLTFLoader } from '../vendor/GLTFLoader.js';
+import { GLTFLoader } from '../vendor/GLTFLoader.min.js';
 
 export function buildRefRocks(THREE, P, terrainHeight, makeRng) {
   const group = new THREE.Group();
