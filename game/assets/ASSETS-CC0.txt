@@ -1,0 +1,60 @@
+Poly Haven CC0 Texture Assets
+Downloaded: 2026-12-21
+Processing: Original diffuse 1k JPG (1024x1024) resized with PIL to 512x512, saved as JPEG quality 72.
+License page: https://polyhaven.com/license
+
+Files
+-----
+1. grass.jpg - 40426 bytes - 512x512 JPEG q72
+   Source asset: aerial_grass_rock (diffuse, 1k JPG)
+   Source URL: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg
+   Asset page: https://polyhaven.com/a/aerial_grass_rock
+   Original file: 666655 bytes, 1024x1024
+   Original MD5: e920ce36afd0abff000b8366d3d768d3 (matches Poly Haven API https://api.polyhaven.com/files/aerial_grass_rock)
+
+2. rock.jpg - 40330 bytes - 512x512 JPEG q72
+   Source asset: cliff_side (diffuse, 1k JPG)
+   Source URL: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cliff_side/cliff_side_diff_1k.jpg
+   Asset page: https://polyhaven.com/a/cliff_side
+   Original file: 859756 bytes, 1024x1024
+   Original MD5: a64986e5f858e4f8df30f0394ededd78 (matches Poly Haven API https://api.polyhaven.com/files/cliff_side)
+
+3. sand.jpg - 44120 bytes - 512x512 JPEG q72
+   Source asset: coast_sand_01 (diffuse, 1k JPG)
+   Source URL: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_diff_1k.jpg
+   Asset page: https://polyhaven.com/a/coast_sand_01
+   Original file: 960614 bytes, 1024x1024
+   Original MD5: a1e243fc8635806381505c7dc44b192a (matches Poly Haven API https://api.polyhaven.com/files/coast_sand_01)
+
+4. forest.jpg - 54748 bytes - 512x512 JPEG q72
+   Source asset: forest_ground_04 (diffuse, 1k JPG)
+   Source URL: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg
+   Asset page: https://polyhaven.com/a/forest_ground_04
+   Original file: 1113899 bytes, 1024x1024
+   Original MD5: 6ad9df4d731a238299806f739a26af83 (matches Poly Haven API https://api.polyhaven.com/files/forest_ground_04)
+
+Total processed size (4 JPGs): 179624 bytes
+
+License (CC0)
+-------------
+Source: https://polyhaven.com/license
+
+Poly Haven states that all assets on its site (HDRIs, textures and 3D models)
+are licensed as CC0, effectively Public Domain even in jurisdictions that do
+not support the Public Domain.
+
+In other words, per Poly Haven:
+- You can use our assets for any purpose, including commercial work.
+- You do not need to give credit or attribution when using them (although it is appreciated).
+- You can redistribute them, share them around, include them when sharing your own work, or even in a product you sell.
+
+CC0 summary: https://creativecommons.org/publicdomain/zero/1.0/
+
+Reference-scene models (added 2026-12-21, Poly Haven CC0, 1k glTF)
+------------------------------------------------------------------
+- assets/models/rock_face_01/ (gltf+bin+512px diffuse) — https://polyhaven.com/a/rock_face_01
+- assets/models/rock_face_02/ (gltf+bin+512px diffuse) — https://polyhaven.com/a/rock_face_02
+- assets/models/rock_07/      (gltf+bin+512px diffuse) — https://polyhaven.com/a/rock_07
+Normal/ARM maps omitted and material references stripped to control size;
+diffuse resized 1024->512 JPEG q72. License CC0 as above.
+Three.js GLTFLoader/BufferGeometryUtils vendored from three@0.160.0 (MIT).

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Coast Courier — a sunset flight game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1a1026; }
+  #gl, #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #game { touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="game" aria-label="Ember Coast Courier: fly a small courier plane through glowing rings over a sunset coast, then land on the runway"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
